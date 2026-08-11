@@ -1,0 +1,19 @@
+- generic [active] [ref=f35e1]:
+  - generic [ref=f35e90]:
+    - generic [ref=f35e173]:
+      - generic [ref=f35e174]:
+        - img "Cregis" [ref=f35e175]
+        - heading "Cregis Custody" [level=1] [ref=f35e176]
+      - generic [ref=f35e212]:
+        - heading "一款兼具设计美学与高效开发的后台系统" [level=1] [ref=f35e213]
+        - paragraph [ref=f35e214]: 美观实用的界面，经过视觉优化，确保卓越的用户体验
+    - generic [ref=f35e142]:
+      - button [ref=f35e231] [cursor=pointer]
+      - generic [ref=f35e157]:
+        - generic [ref=f35e164]:
+          - heading "Two-factor authentication" [level=1] [ref=f35e237]
+          - paragraph
+        - button "← Back to sign in" [ref=f35e172]
+  - generic [ref=f35e78]:
+    - generic "Toggle devtools panel" [ref=f35e79] [cursor=pointer]
+    - generic "Toggle Component Inspector" [ref=f35e85] [cursor=pointer]

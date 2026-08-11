@@ -1,0 +1,217 @@
+- generic [ref=e55]:
+  - generic [ref=e58]:
+    - link "Vue3 Admin Better" [ref=e60] [cursor=pointer]:
+      - /url: "#/"
+    - menubar [ref=e65]:
+      - menuitem "首页" [ref=e66] [cursor=pointer]
+      - menuitem "组件" [expanded] [ref=e71]:
+        - menu [ref=e82]:
+          - menuitem "Vue 3 示例" [ref=e83] [cursor=pointer]
+          - menuitem "表格" [ref=e85] [cursor=pointer]
+          - menuitem "树形控件" [ref=e87] [cursor=pointer]
+          - menuitem "图标" [ref=e89] [cursor=pointer]
+          - menuitem "表单" [ref=e91] [cursor=pointer]
+          - menuitem "图表" [ref=e93] [cursor=pointer]
+          - menuitem "权限管理" [ref=e95] [cursor=pointer]
+          - menuitem "嵌套路由" [ref=e97]
+          - menuitem "富文本编辑器" [ref=e103] [cursor=pointer]
+          - menuitem "文件上传" [ref=e105] [cursor=pointer]
+          - menuitem "系统设置" [ref=e107] [cursor=pointer]
+          - menuitem "通知中心" [ref=e109] [cursor=pointer]
+          - menuitem "日历" [ref=e111] [cursor=pointer]
+          - menuitem "任务管理" [ref=e113] [cursor=pointer]
+          - menuitem "数据统计" [ref=e115] [cursor=pointer]
+          - menuitem "帮助中心" [ref=e117] [cursor=pointer]
+          - menuitem "项目管理" [ref=e119] [cursor=pointer]
+          - menuitem "团队管理" [ref=e121] [cursor=pointer]
+          - menuitem "工作流" [ref=e123] [cursor=pointer]
+          - menuitem "知识库" [ref=e125] [cursor=pointer]
+          - menuitem "客户管理" [ref=e127] [cursor=pointer]
+          - menuitem "产品管理" [ref=e129] [cursor=pointer]
+          - menuitem "订单管理" [ref=e131] [cursor=pointer]
+      - menuitem "模板市场" [ref=e133] [cursor=pointer]
+      - menuitem "找工作" [ref=e140] [cursor=pointer]
+      - menuitem "错误页" [ref=e145]
+      - menuitem "支持我们" [ref=e154] [cursor=pointer]
+  - generic [ref=e159]:
+    - generic [ref=e160]:
+      - generic [ref=e162]:
+        - navigation "Breadcrumb" [ref=e167]:
+          - link "首页" [ref=e169]
+        - generic [ref=e171]:
+          - generic "进入全屏" [ref=e172]
+          - img "主题配置" [ref=e176] [cursor=pointer]
+          - img "重载所有路由" [ref=e178] [cursor=pointer]
+          - button "用户头像 admin 管理员" [ref=e181] [cursor=pointer]:
+            - img "用户头像" [ref=e183]
+            - generic [ref=e184]:
+              - generic [ref=e185]: admin
+              - generic [ref=e186]: 管理员
+      - generic [ref=e189]:
+        - generic [ref=e190]:
+          - tablist [ref=e194]:
+            - tab "首页" [selected] [ref=e195]
+          - generic:
+            - tabpanel "首页"
+        - button [ref=e201] [cursor=pointer]
+    - generic [ref=e207] [cursor=pointer]:
+      - generic [ref=e208]:
+        - generic [ref=e209]: Ad
+        - link "IT运维节特惠，Max版本买1得4，点我购买" [ref=e211]:
+          - /url: https://api.vuejs-core.cn/pay/alipayPageRedirect?amount=1299
+      - generic [ref=e212]:
+        - generic [ref=e213]: Ad
+        - link "IT运维节特惠，Shop版本新老用户限时折扣，点我购买" [ref=e215]:
+          - /url: https://api.vuejs-core.cn/pay/alipayPageRedirect?amount=1399
+      - generic [ref=e216]:
+        - generic [ref=e217]: Ad
+        - link "IT运维节特惠，Max版本买1得4，点我购买" [ref=e219]:
+          - /url: https://api.vuejs-core.cn/pay/alipayPageRedirect?amount=1299
+      - generic [ref=e220]:
+        - generic [ref=e221]: Ad
+        - link "IT运维节特惠，Shop版本新老用户限时折扣，点我购买" [ref=e223]:
+          - /url: https://api.vuejs-core.cn/pay/alipayPageRedirect?amount=1399
+    - generic [ref=e224]:
+      - link "View source on Github" [ref=e225] [cursor=pointer]:
+        - /url: https://github.com/zxwk1998/vue-admin-better
+      - generic [ref=e231]:
+        - alert [ref=e233]:
+          - paragraph [ref=e235]:
+            - generic [ref=e236]:
+              - link [ref=e237] [cursor=pointer]:
+                - /url: https://github.com/zxwk1998/vue-admin-better
+              - paragraph [ref=e239]:
+                - text: 愿您新的一年平安喜乐，万事顺意，所得皆所愿！
+                - link "admin-plus演示地址" [ref=e240] [cursor=pointer]:
+                  - /url: https://vuejs-core.cn/admin-plus/
+                - text: ，
+                - link "shop-vite演示地址" [ref=e241] [cursor=pointer]:
+                  - /url: https://vuejs-core.cn/shop-vite/
+        - generic [ref=e248] [cursor=pointer]:
+          - generic [ref=e249]: 视频播放器
+          - generic [ref=e255]: 支持多种格式的视频播放
+          - generic [ref=e258]:
+            - generic [ref=e259]: 708K
+            - generic [ref=e264]: 47K
+        - generic [ref=e270] [cursor=pointer]:
+          - generic [ref=e271]: 表格
+          - generic [ref=e277]: 功能强大的数据表格组件
+          - generic [ref=e280]:
+            - generic [ref=e281]: 531K
+            - generic [ref=e286]: 47K
+        - generic [ref=e292] [cursor=pointer]:
+          - generic [ref=e293]: 源码
+          - generic [ref=e299]: 开源项目源码下载
+          - generic [ref=e302]:
+            - generic [ref=e303]: 679K
+            - generic [ref=e308]: 27K
+        - generic [ref=e314] [cursor=pointer]:
+          - generic [ref=e315]: 书籍
+          - generic [ref=e322]: 技术文档和教程
+          - generic [ref=e325]:
+            - generic [ref=e326]: 655K
+            - generic [ref=e331]: 73K
+        - generic [ref=e337] [cursor=pointer]:
+          - generic [ref=e338]: 公告
+          - generic [ref=e346]: 系统公告和通知
+          - generic [ref=e349]:
+            - generic [ref=e350]: 409K
+            - generic [ref=e355]: 76K
+        - generic [ref=e361] [cursor=pointer]:
+          - generic [ref=e362]: 礼物
+          - generic [ref=e371]: 免费资源和福利
+          - generic [ref=e374]:
+            - generic [ref=e375]: 527K
+            - generic [ref=e380]: 84K
+        - generic [ref=e386] [cursor=pointer]:
+          - generic [ref=e387]: 公平的世界
+          - generic [ref=e393]: 开源社区贡献
+          - generic [ref=e396]:
+            - generic [ref=e397]: 135K
+            - generic [ref=e402]: 41K
+        - generic [ref=e408] [cursor=pointer]:
+          - generic [ref=e409]: 休息一下
+          - generic [ref=e415]: 放松心情，享受生活
+          - generic [ref=e418]:
+            - generic [ref=e419]: 381K
+            - generic [ref=e424]: 78K
+        - generic [ref=e428]:
+          - generic [ref=e429]: 访问量
+          - generic [ref=e431]:
+            - generic [ref=e432]:
+              - generic [ref=e433]: 今日访问趋势
+              - generic [ref=e436]:
+                - generic [ref=e437]: "50047"
+                - generic [ref=e438]: 总访问量
+            - generic [ref=e444]:
+              - generic [ref=e445]: 较昨日增长 12.5%
+              - generic [ref=e450]: 活跃用户 2.3K
+        - generic [ref=e456]:
+          - generic [ref=e457]: 授权数
+          - generic [ref=e459]:
+            - generic [ref=e460]:
+              - generic [ref=e461]: 授权统计
+              - generic [ref=e464]:
+                - generic [ref=e465]: "1628"
+                - generic [ref=e466]: 总授权数
+            - generic [ref=e472]:
+              - generic [ref=e473]: 较昨日增长 8.3%
+              - generic [ref=e478]: 今日新增 156
+        - generic [ref=e486]:
+          - generic [ref=e487]: 用户活跃度
+          - generic [ref=e489]:
+            - generic [ref=e490]:
+              - generic [ref=e491]: 用户活跃统计
+              - generic [ref=e494]:
+                - generic [ref=e495]: "12766"
+                - generic [ref=e496]: 活跃用户
+            - generic [ref=e502]:
+              - generic [ref=e503]: 较昨日增长 15.2%
+              - generic [ref=e508]: 在线时长 2.5h
+        - generic [ref=e516]:
+          - generic [ref=e517]: 系统性能
+          - generic [ref=e519]:
+            - generic [ref=e520]:
+              - generic [ref=e521]: 性能监控
+              - generic [ref=e524]:
+                - generic [ref=e525]: 98.5%
+                - generic [ref=e526]: 系统可用性
+            - generic [ref=e532]:
+              - generic [ref=e533]: 运行正常
+              - generic [ref=e536]: 响应时间 120ms
+        - generic [ref=e543]:
+          - generic [ref=e544]: 依赖信息
+          - generic [ref=e545]: Rspack版本
+          - generic [ref=e548]:
+            - generic [ref=e549]:
+              - generic [ref=e551]:
+                - generic [ref=e552]: Vue版本
+                - generic [ref=e553]: ^3.5.26
+              - generic [ref=e555]:
+                - generic [ref=e556]: Vuex版本
+                - generic [ref=e557]: ^4.1.0
+              - generic [ref=e559]:
+                - generic [ref=e560]: Vue Router
+                - generic [ref=e561]: ^4.6.4
+              - generic [ref=e563]:
+                - generic [ref=e564]: Element Plus
+                - generic [ref=e565]: ^2.13.0
+              - generic [ref=e567]:
+                - generic [ref=e568]: Axios版本
+                - generic [ref=e569]: ^1.13.2
+              - generic [ref=e571]:
+                - generic [ref=e572]: Sass版本
+                - generic [ref=e573]: 1.71.1
+            - generic [ref=e574]:
+              - generic [ref=e575]: 系统信息
+              - generic [ref=e577]:
+                - generic [ref=e578]:
+                  - generic [ref=e579]: "构建时间:"
+                  - generic [ref=e580]: 2025-12-22 11:02:43
+                - generic [ref=e581]:
+                  - generic [ref=e582]: "运行环境:"
+                  - generic [ref=e583]: production
+                - generic [ref=e584]:
+                  - generic [ref=e585]: "用户代理:"
+                  - generic [ref=e586]: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36
+      - contentinfo [ref=e587]: Copyright vue3-admin-better 开源免费版 2026

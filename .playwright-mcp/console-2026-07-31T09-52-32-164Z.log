@@ -1,0 +1,13 @@
+[    1312ms] [INFO] [Mock] 成功设置 10 个模拟接口 @ https://zxwk1998.github.io/vue3-admin-better/js/app.718610ba.js:0
+[    1312ms] [LOG] 生产环境已启用Mock拦截，所有接口请求将被Mock拦截 @ https://zxwk1998.github.io/vue3-admin-better/js/app.718610ba.js:0
+[    1315ms] [LOG] > 欢迎使用vue-admin-better，github开源地址：https://github.com/zxwk1998/vue-admin-better @ https://zxwk1998.github.io/vue3-admin-better/js/4787.5de3c8da.js:18
+[    1315ms] [LOG] > 欢迎使用vue-admin-better，码云开源地址：https://gitee.com/chu1204505056/vue-admin-better @ https://zxwk1998.github.io/vue3-admin-better/js/4787.5de3c8da.js:18
+[    1315ms] [LOG] > pro版演示地址：http://vuejs-core.cn/admin-pro @ https://zxwk1998.github.io/vue3-admin-better/js/4787.5de3c8da.js:18
+[    1315ms] [LOG] > plus版演示地址：http://vuejs-core.cn/admin-plus @ https://zxwk1998.github.io/vue3-admin-better/js/4787.5de3c8da.js:18
+[    1315ms] [LOG] > shop版演示地址：http://vuejs-core.cn/shop-vite @ https://zxwk1998.github.io/vue3-admin-better/js/4787.5de3c8da.js:18
+[    1315ms] [LOG] > 找好工作就到【好工作就业参考网】查看就业避坑指南：https://job.vuejs-core.cn/ @ https://zxwk1998.github.io/vue3-admin-better/js/4787.5de3c8da.js:18
+[    1315ms] [LOG] > 使用中出现任何问题可加QQ群反馈，获取基础版、文档，请我们喝杯咖啡（如若情况不允许，请勿勉强）：https://gitee.com/chu1204505056/vue-admin-better#-%E5%89%8D%E7%AB%AF%E8%AE%A8%E8%AE%BA-qq-%E7%BE%A4 @ https://zxwk1998.github.io/vue3-admin-better/js/4787.5de3c8da.js:18
+[    1315ms] [LOG] > 如果您不希望显示以上信息，可在config中配置关闭 @ https://zxwk1998.github.io/vue3-admin-better/js/4787.5de3c8da.js:18
+[    1315ms] [LOG] 
+ @ https://zxwk1998.github.io/vue3-admin-better/js/4787.5de3c8da.js:18
+[    2320ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://zxwk1998.github.io/favicon.ico:0

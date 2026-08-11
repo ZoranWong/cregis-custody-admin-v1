@@ -1,0 +1,21 @@
+- generic [active] [ref=f10e1]:
+  - generic [ref=f10e3]:
+    - generic [ref=f10e4]:
+      - generic [ref=f10e5]:
+        - img "Cregis" [ref=f10e6]
+        - heading "Cregis Custody" [level=1] [ref=f10e7]
+      - generic [ref=f10e43]:
+        - heading "一款兼具设计美学与高效开发的后台系统" [level=1] [ref=f10e44]
+        - paragraph [ref=f10e45]: 美观实用的界面，经过视觉优化，确保卓越的用户体验
+    - generic [ref=f10e55]:
+      - button [ref=f10e63] [cursor=pointer]
+      - generic [ref=f10e69]:
+        - generic [ref=f10e70]:
+          - heading "Sign in to Custody Admin" [level=3] [ref=f10e71]
+          - paragraph [ref=f10e72]: Use your passkey to sign in quickly.
+          - button "Continue with Passkey" [ref=f10e73] [cursor=pointer]
+          - generic [ref=f10e74]: or
+        - generic [ref=f10e75]: Custody Admin · Internal Employee Access
+  - generic [ref=f10e76]:
+    - generic "Toggle devtools panel" [ref=f10e77] [cursor=pointer]
+    - generic "Toggle Component Inspector" [ref=f10e83] [cursor=pointer]

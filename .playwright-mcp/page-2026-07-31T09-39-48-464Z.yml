@@ -1,0 +1,212 @@
+- generic [active] [ref=f12e1]:
+  - generic [ref=f12e2]:
+    - generic [ref=f12e4]:
+      - generic [ref=f12e5]:
+        - generic [ref=f12e6]:
+          - link "DuckDuckGo home" [ref=f12e7] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f12e8]: DuckDuckGo
+          - generic [ref=f12e15]:
+            - combobox "Search privately" [ref=f12e17]: design system "adopt adapt create" criticism limitations oversimplified
+            - button "search" [ref=f12e19] [cursor=pointer]
+        - button "Open menu" [ref=f12e23] [cursor=pointer]
+      - navigation [ref=f12e31]:
+        - list [ref=f12e32]:
+          - listitem [ref=f12e33]:
+            - link "All" [ref=f12e34] [cursor=pointer]:
+              - /url: /?q=design+system+%22adopt+adapt+create%22+criticism+limitations+oversimplified&ia=web
+          - listitem [ref=f12e37]:
+            - link "Images" [ref=f12e38] [cursor=pointer]:
+              - /url: /?q=design+system+%22adopt+adapt+create%22+criticism+limitations+oversimplified&ia=images&iax=images
+          - listitem [ref=f12e39]:
+            - link "Videos" [ref=f12e40] [cursor=pointer]:
+              - /url: /?q=design+system+%22adopt+adapt+create%22+criticism+limitations+oversimplified&ia=videos&iax=videos
+          - listitem [ref=f12e41]:
+            - link "News" [ref=f12e42] [cursor=pointer]:
+              - /url: /?q=design+system+%22adopt+adapt+create%22+criticism+limitations+oversimplified&ia=news&iar=news
+          - listitem [ref=f12e43]:
+            - link "Maps" [ref=f12e44] [cursor=pointer]:
+              - /url: /?q=design+system+%22adopt+adapt+create%22+criticism+limitations+oversimplified&iaxm=maps
+        - list [ref=f12e45]:
+          - listitem [ref=f12e46]:
+            - link "Duck.ai" [ref=f12e48] [cursor=pointer]:
+              - /url: /?q=design+system+%22adopt+adapt+create%22+criticism+limitations+oversimplified&ia=chat
+          - listitem [ref=f12e52]:
+            - button "Search Settings ✀" [ref=f12e54] [cursor=pointer]:
+              - generic [ref=f12e57]: Search Settings
+              - generic [ref=f12e58]: ✀
+    - navigation [ref=f12e67]:
+      - generic [ref=f12e70] [cursor=pointer]:
+        - generic [ref=f12e71]: Protected
+        - img [ref=f12e79]: ▼
+      - generic [ref=f12e83] [cursor=pointer]:
+        - generic [ref=f12e86]:
+          - switch "✓" [ref=f12e87]
+          - generic [ref=f12e89]: Taiwan
+        - img [ref=f12e90]: ▼
+      - generic [ref=f12e94] [cursor=pointer]:
+        - generic [ref=f12e95]: "Safe search: moderate"
+        - img [ref=f12e96]: ▼
+      - generic [ref=f12e100] [cursor=pointer]:
+        - generic [ref=f12e101]: Any time
+        - img [ref=f12e102]: ▼
+    - list [ref=f12e105]:
+      - button "Close menu" [ref=f12e106] [cursor=pointer]
+      - list [ref=f12e110]:
+        - listitem [ref=f12e111]: Search
+        - listitem [ref=f12e112]:
+          - link "Homepage" [ref=f12e113] [cursor=pointer]:
+            - /url: https://start.duckduckgo.com/
+        - listitem [ref=f12e114]:
+          - link "Themes" [ref=f12e115] [cursor=pointer]:
+            - /url: /settings#appearance
+        - listitem [ref=f12e116]:
+          - link "Settings" [ref=f12e117] [cursor=pointer]:
+            - /url: /settings
+      - list [ref=f12e118]:
+        - listitem [ref=f12e119]: Share Feedback
+        - listitem [ref=f12e120]:
+          - generic [ref=f12e123]:
+            - button "Positive feedback" [ref=f12e124] [cursor=pointer]
+            - button "Negative feedback" [ref=f12e128] [cursor=pointer]
+      - list [ref=f12e132]:
+        - listitem [ref=f12e133]: Downloads
+        - listitem [ref=f12e134]:
+          - link "iOS Browser" [ref=f12e135] [cursor=pointer]:
+            - /url: https://apps.apple.com/app/duckduckgo-private-browser/id663592361?platform=iphone&pt=866401&mt=8&ct=serp-atb-serp
+        - listitem [ref=f12e136]:
+          - link "Android Browser" [ref=f12e137] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.duckduckgo.mobile.android&referrer=utm_campaign%3Dserp-atb-serp%26origin%3Dfunnel_playstore_searchresults
+        - listitem [ref=f12e138]:
+          - link "Mac Browser" [ref=f12e139] [cursor=pointer]:
+            - /url: /mac?origin=funnel_browser_searchresults
+        - listitem [ref=f12e140]:
+          - link "Windows Browser" [ref=f12e141] [cursor=pointer]:
+            - /url: /windows?origin=funnel_browser_searchresults
+        - listitem [ref=f12e142]: Browser Extensions
+      - list [ref=f12e143]:
+        - listitem [ref=f12e144]: More From DuckDuckGo
+        - listitem [ref=f12e145]:
+          - generic [ref=f12e148]:
+            - button "Dismiss promotion" [ref=f12e149] [cursor=pointer]
+            - generic [ref=f12e152]:
+              - paragraph [ref=f12e154]: Upgrade to our Private Browser
+              - paragraph [ref=f12e166]: Fast. Secure. Free.
+            - link "Install Mac Browser" [ref=f12e167] [cursor=pointer]:
+              - /url: /mac
+        - listitem [ref=f12e170]:
+          - link "Duck.ai" [ref=f12e171] [cursor=pointer]:
+            - /url: https://duck.ai
+        - listitem [ref=f12e172]:
+          - link "Email Protection" [ref=f12e173] [cursor=pointer]:
+            - /url: /email
+        - listitem [ref=f12e174]:
+          - link "Newsletter" [ref=f12e175] [cursor=pointer]:
+            - /url: /newsletter
+        - listitem [ref=f12e176]:
+          - link "Blog" [ref=f12e177] [cursor=pointer]:
+            - /url: /blog
+        - listitem [ref=f12e178]:
+          - link "Podcast" [ref=f12e179] [cursor=pointer]:
+            - /url: https://insideduckduckgo.substack.com/?showWelcome=true
+        - listitem [ref=f12e180]:
+          - link "Collaborations" [ref=f12e181] [cursor=pointer]:
+            - /url: /collaborations
+      - list [ref=f12e182]:
+        - listitem [ref=f12e183]: Learn More
+        - listitem [ref=f12e184]:
+          - link "What’s New" [ref=f12e185] [cursor=pointer]:
+            - /url: /updates
+        - listitem [ref=f12e186]:
+          - link "Compare Privacy" [ref=f12e187] [cursor=pointer]:
+            - /url: /compare-privacy
+        - listitem [ref=f12e188]:
+          - link "About Our Browser" [ref=f12e189] [cursor=pointer]:
+            - /url: /app
+        - listitem [ref=f12e190]:
+          - link "About DuckDuckGo" [ref=f12e191] [cursor=pointer]:
+            - /url: /about
+      - list [ref=f12e192]:
+        - listitem [ref=f12e193]: Other Resources
+        - listitem [ref=f12e194]:
+          - link "Help" [ref=f12e195] [cursor=pointer]:
+            - /url: /duckduckgo-help-pages
+        - listitem [ref=f12e196]:
+          - link "Community" [ref=f12e197] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/duckduckgo/
+        - listitem [ref=f12e198]:
+          - link "Careers" [ref=f12e199] [cursor=pointer]:
+            - /url: /careers
+        - listitem [ref=f12e200]:
+          - link "Privacy Policy" [ref=f12e201] [cursor=pointer]:
+            - /url: /privacy
+        - listitem [ref=f12e202]:
+          - link "Terms of Service" [ref=f12e203] [cursor=pointer]:
+            - /url: /terms
+        - listitem [ref=f12e204]:
+          - link "Press Kit" [ref=f12e205] [cursor=pointer]:
+            - /url: /press
+        - listitem [ref=f12e206]:
+          - link "Advertise on Search" [ref=f12e207] [cursor=pointer]:
+            - /url: /duckduckgo-help-pages/company/advertise-on-duckduckgo-search
+  - generic [ref=f12e211]:
+    - generic [ref=f12e213]:
+      - generic [ref=f12e224]:
+        - heading "Introducing DuckDuckGo Collaborations" [level=3] [ref=f12e225]
+        - paragraph [ref=f12e226]: Expertly crafted products for people who give a duck about privacy.
+      - link "See More" [ref=f12e227] [cursor=pointer]:
+        - /url: https://duckduckgo.com/collaborations
+    - generic [ref=f12e229]:
+      - generic [ref=f12e230]:
+        - heading "Learn More" [level=3] [ref=f12e231]
+        - list [ref=f12e232]:
+          - listitem [ref=f12e233]:
+            - link "What's New" [ref=f12e234] [cursor=pointer]:
+              - /url: https://duckduckgo.com/updates
+          - listitem [ref=f12e235]:
+            - link "About Browser" [ref=f12e236] [cursor=pointer]:
+              - /url: https://duckduckgo.com/app
+          - listitem [ref=f12e237]:
+            - link "Compare Privacy" [ref=f12e238] [cursor=pointer]:
+              - /url: https://duckduckgo.com/compare-privacy
+          - listitem [ref=f12e239]:
+            - link "Help Pages" [ref=f12e240] [cursor=pointer]:
+              - /url: https://duckduckgo.com/duckduckgo-help-pages/
+      - generic [ref=f12e241]:
+        - heading "Get More" [level=3] [ref=f12e242]
+        - list [ref=f12e243]:
+          - listitem [ref=f12e244]:
+            - link "Email Protection" [ref=f12e245] [cursor=pointer]:
+              - /url: https://duckduckgo.com/email
+          - listitem [ref=f12e246]:
+            - generic [ref=f12e247]:
+              - link "Podcast" [ref=f12e249] [cursor=pointer]:
+                - /url: https://insideduckduckgo.substack.com/?showWelcome=true
+              - generic [ref=f12e250]:
+                - text: "&"
+                - link "Newsletter" [ref=f12e251] [cursor=pointer]:
+                  - /url: https://duckduckgo.com/newsletter
+          - listitem [ref=f12e252]:
+            - link "Collaborations" [ref=f12e253] [cursor=pointer]:
+              - /url: https://duckduckgo.com/collaborations
+  - generic [ref=f12e256]:
+    - generic [ref=f12e257]: Unfortunately, bots use DuckDuckGo too.
+    - generic [ref=f12e258]: Please complete the following challenge to confirm this search was made by a human.
+    - generic [ref=f12e259]: "Select all squares containing a duck:"
+    - button "Submit" [ref=f12e281] [cursor=pointer]
+  - button "Share Feedback" [ref=f12e285] [cursor=pointer]
+  - generic [ref=f12e286]:
+    - generic [ref=f12e288]:
+      - banner [ref=f12e289]:
+        - paragraph [ref=f12e291]: Upgrade to our browser.
+      - generic [ref=f12e292]:
+        - paragraph [ref=f12e298]:
+          - generic [ref=f12e299]:
+            - text: Try the
+            - strong [ref=f12e300]: DuckDuckGo Browser.
+            - text: Fast. Free. Private.
+        - link "Download Browser" [ref=f12e301] [cursor=pointer]:
+          - /url: https://duckduckgo.com/mac?origin=funnel_browser_searchresults__popover
+      - paragraph [ref=f12e307]:
+        - generic [ref=f12e308]: Free
+    - button [ref=f12e310] [cursor=pointer]

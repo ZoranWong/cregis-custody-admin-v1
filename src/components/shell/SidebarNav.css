@@ -1,0 +1,146 @@
+.sidebar {
+  position: fixed;
+  top: var(--topbar-height);
+  left: 0;
+  bottom: 0;
+  width: var(--sidebar-width);
+  background: #fff;
+  border-right: 1px solid var(--ink-200);
+  overflow-y: auto;
+  z-index: 50;
+  padding: 12px 0 16px;
+}
+
+.nav-section {
+  margin-bottom: 4px;
+}
+
+.nav-section + .nav-section {
+  border-top: 1px solid var(--ink-100);
+  margin-top: 4px;
+  padding-top: 4px;
+}
+
+.nav-section-title {
+  width: 100%;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 12px 4px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-500);
+  cursor: pointer;
+}
+
+.nav-section-title:hover {
+  color: var(--ink-700);
+}
+
+.nav-section-title::after {
+  content: "";
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 140ms ease, opacity 140ms ease;
+  opacity: 0.5;
+}
+
+.nav-section-title.expanded::after {
+  transform: rotate(45deg);
+}
+
+.nav-section-items {
+  display: none;
+  padding: 2px 8px 4px;
+}
+
+.nav-section-items.expanded {
+  display: block;
+}
+
+.nav-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-600);
+  cursor: pointer;
+  transition: background 140ms ease, color 140ms ease;
+  white-space: nowrap;
+}
+
+.nav-item:hover {
+  background: var(--ink-50);
+  color: var(--ink-950);
+}
+
+.nav-item.active {
+  background: var(--accent-50);
+  color: var(--accent-700);
+  font-weight: 600;
+  border-left: 3px solid var(--accent-600);
+  padding-left: 7px;
+}
+
+.nav-item.disabled {
+  color: var(--ink-300);
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.nav-svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  opacity: 0.5;
+  transition: opacity 140ms ease;
+}
+
+.nav-item:hover .nav-svg {
+  opacity: 0.7;
+}
+
+.nav-item.active .nav-svg {
+  opacity: 1;
+}
+
+.nav-item.disabled .nav-svg {
+  opacity: 0.35;
+}
+
+.lock {
+  margin-left: auto;
+  font-size: 11px;
+  opacity: 0.5;
+}
+
+.nav-badge {
+  margin-left: auto;
+  min-width: 18px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--warning-50);
+  color: var(--warning-700);
+  font-size: 11px;
+  font-weight: 500;
+  text-align: center;
+}
+
+@media (max-width: 960px) {
+  .sidebar {
+    display: none;
+  }
+}

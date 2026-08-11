@@ -1,0 +1,44 @@
+- generic [active] [ref=f14e1]:
+  - banner [ref=f14e2]:
+    - button "Skip to content" [ref=f14e3] [cursor=pointer]
+    - button "Accessibility Feedback" [ref=f14e6] [cursor=pointer]
+    - generic [ref=f14e9]:
+      - link [ref=f14e10] [cursor=pointer]:
+        - /url: /?FORM=Z9FD1
+        - heading "Back to Bing search" [level=1] [ref=f14e11]
+      - search [ref=f14e12]:
+        - button "Search" [ref=f14e15] [cursor=pointer]
+        - searchbox "Enter your search here - Search suggestions will show as you type" [ref=f14e16]: "\"more custom your design-system solution\" criticism OR nuance OR flawed"
+        - button "Search using an image" [ref=f14e19] [cursor=pointer]
+    - complementary "Account Rewards and Preferences" [ref=f14e21]:
+      - button "Microsoft Rewards"
+      - link "Sign in" [ref=f14e22] [cursor=pointer]:
+        - /url: javascript:void(0)
+    - navigation "Search Filter" [ref=f14e24]:
+      - list [ref=f14e25]:
+        - listitem [ref=f14e26]:
+          - link "All" [ref=f14e27] [cursor=pointer]:
+            - /url: /?scope=web&FORM=HDRSC1
+        - listitem [ref=f14e28]:
+          - link "Search" [ref=f14e29] [cursor=pointer]:
+            - /url: /copilotsearch?q=%22more+custom+your+design-system+solution%22+criticism+OR+nuance+OR+flawed&FORM=CSSCOP
+        - listitem [ref=f14e32]:
+          - link "Images" [ref=f14e33] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=26f3260d6297275973619839500393ae2ab95f92f2a515618b9f03fc14d5370aJmltdHM9MTc4NTQ1NjAwMA&ptn=3&ver=2&hsh=4&fclid=3f04981b-6402-6ae1-17a0-8fbc65b66b06&u=a1L2ltYWdlcy9zZWFyY2g_cT0lMjJtb3JlK2N1c3RvbSt5b3VyK2Rlc2lnbi1zeXN0ZW0rc29sdXRpb24lMjIrY3JpdGljaXNtK09SK251YW5jZStPUitmbGF3ZWQmRk9STT1IRFJTQzI&ntb=1
+        - listitem [ref=f14e34]:
+          - link "Videos" [ref=f14e35] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=cd45f3ef8624b44e4618e4f29df64a7377828645fb1aabfcf0f45fe70a3040f8JmltdHM9MTc4NTQ1NjAwMA&ptn=3&ver=2&hsh=4&fclid=3f04981b-6402-6ae1-17a0-8fbc65b66b06&u=a1L3ZpZGVvcy9zZWFyY2g_cT0lMjJtb3JlK2N1c3RvbSt5b3VyK2Rlc2lnbi1zeXN0ZW0rc29sdXRpb24lMjIrY3JpdGljaXNtK09SK251YW5jZStPUitmbGF3ZWQmRk9STT1IRFJTQzM&ntb=1
+        - listitem [ref=f14e36]:
+          - link "Maps" [ref=f14e37] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=1d5594e57ecdb0efa1b4b16368359619c146aac13382fe2dcf83afdf1ec28c6dJmltdHM9MTc4NTQ1NjAwMA&ptn=3&ver=2&hsh=4&fclid=3f04981b-6402-6ae1-17a0-8fbc65b66b06&u=a1L21hcHM_cT0lMjJtb3JlK2N1c3RvbSt5b3VyK2Rlc2lnbi1zeXN0ZW0rc29sdXRpb24lMjIrY3JpdGljaXNtK09SK251YW5jZStPUitmbGF3ZWQmRk9STT1IRFJTQzQ&ntb=1
+        - listitem [ref=f14e38]:
+          - button [ref=f14e39] [cursor=pointer]
+  - contentinfo [ref=f14e43]:
+    - generic [ref=f14e44]:
+      - list:
+        - listitem [ref=f14e45]:
+          - link "Privacy" [ref=f14e46] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=245d681f257fdeca7bd4b1e4970643d936a658037e1aabc559d5fc6873e80470JmltdHM9MTc4NTQ1NjAwMA&ptn=3&ver=2&hsh=4&fclid=3f04981b-6402-6ae1-17a0-8fbc65b66b06&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1
+        - listitem [ref=f14e47]:
+          - link "Terms" [ref=f14e48] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=0b68eb3ff25b13ef048bf4af402c51746455dfd3cf2fbe135ab036cec50e902fJmltdHM9MTc4NTQ1NjAwMA&ptn=3&ver=2&hsh=4&fclid=3f04981b-6402-6ae1-17a0-8fbc65b66b06&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1

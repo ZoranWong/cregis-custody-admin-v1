@@ -1,0 +1,39 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - img "Cregis" [ref=e6]
+        - heading "Cregis Custody" [level=1] [ref=e7]
+      - generic [ref=e11]:
+        - heading "一款兼具设计美学与高效开发的后台系统" [level=1] [ref=e12]
+        - paragraph [ref=e13]: 美观实用的界面，经过视觉优化，确保卓越的用户体验
+    - generic [ref=e23]:
+      - button [ref=e30] [cursor=pointer]
+      - generic [ref=e35]:
+        - heading "欢迎回来" [level=3] [ref=e36]
+        - paragraph [ref=e37]: 输入您的账号和密码登录
+        - generic [ref=e38]:
+          - generic [ref=e42] [cursor=pointer]:
+            - generic:
+              - combobox [ref=e44]
+              - generic [ref=e45]: 超级管理员
+          - textbox "请输入账号" [ref=e54]: Super
+          - textbox "请输入密码" [ref=e59]: "123456"
+          - generic [ref=e65]:
+            - generic [ref=e66]: 按住滑块拖动
+            - paragraph [ref=e71]: 请拖动滑块完成验证
+          - generic [ref=e72]:
+            - generic [ref=e73] [cursor=pointer]:
+              - generic [ref=e74]:
+                - checkbox "记住密码" [checked]
+              - generic [ref=e76]: 记住密码
+            - link "忘记密码" [ref=e77] [cursor=pointer]:
+              - /url: "#/auth/forget-password"
+          - button "登录" [ref=e79] [cursor=pointer]
+          - generic [ref=e81]:
+            - text: 还没有账号？
+            - link "注册" [ref=e82] [cursor=pointer]:
+              - /url: "#/auth/register"
+  - generic [ref=e83]:
+    - generic "Toggle devtools panel" [ref=e84] [cursor=pointer]
+    - generic "Toggle Component Inspector" [ref=e90] [cursor=pointer]

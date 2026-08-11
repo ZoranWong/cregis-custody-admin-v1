@@ -1,0 +1,16 @@
+[     497ms] [LOG] 
+[32m欢迎使用 Art Design Pro！
+[0m
+[36m哇！你居然在用我的项目～ 好用的话别忘了去 GitHub 点个 ★Star 呀，你的支持就是我更新的超强动力！祝使用体验满分💯
+[0m
+[33mGitHub: https://github.com/Daymychen/art-design-pro
+[0m
+[31m技术支持（QQ群）: 1038930070，和开发者一起交流～ 群里有小伙伴实时答疑，遇到问题不用慌！
+[0m
+ @ http://127.0.0.1:8768/src/utils/sys/console.ts:10
+[     525ms] [LOG] 🍍 "worktabStore" store installed 🆕 @ http://127.0.0.1:8768/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615
+[     750ms] [LOG] 🍍 "authBootstrap" store installed 🆕 @ http://127.0.0.1:8768/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615
+[     751ms] [LOG] 🍍 "session" store installed 🆕 @ http://127.0.0.1:8768/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615
+[     752ms] [LOG] 🍍 "ui" store installed 🆕 @ http://127.0.0.1:8768/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615
+[   94084ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:8768/?token=oxGjmADF31R2' failed:  @ http://127.0.0.1:8768/@vite/client:744
+[   94084ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:8768/@vite/client:864

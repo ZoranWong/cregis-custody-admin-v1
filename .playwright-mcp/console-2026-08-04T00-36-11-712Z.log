@@ -1,0 +1,83 @@
+[     943ms] [LOG] 
+[32m欢迎使用 Art Design Pro！
+[0m
+[36m哇！你居然在用我的项目～ 好用的话别忘了去 GitHub 点个 ★Star 呀，你的支持就是我更新的超强动力！祝使用体验满分💯
+[0m
+[33mGitHub: https://github.com/Daymychen/art-design-pro
+[0m
+[31m技术支持（QQ群）: 1038930070，和开发者一起交流～ 群里有小伙伴实时答疑，遇到问题不用慌！
+[0m
+ @ http://127.0.0.1:8767/src/utils/sys/console.ts:10
+[    1071ms] [LOG] 🍍 "worktabStore" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=4282c339:4615
+[  148315ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:8767/@fs/Users/wang/workspace/cregis-custody-manager/docs/cregis-custody-new/frontend/admin/src/api/request.ts:0
+[  148316ms] [INFO] [hmr] /src/views/auth/login/index.vue failed to apply HMR as it's within a circular import. Reloading page to reset the execution order. To debug and break the circular import, you can run `vite --debug hmr` to log the circular dependency path if a file change triggered it. @ http://127.0.0.1:8767/@vite/client:817
+[  148316ms] [ERROR] [vite] Failed to reload /src/views/auth/login/index.vue. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:8767/@vite/client:808
+[  148399ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:8767/@fs/Users/wang/workspace/cregis-custody-manager/docs/cregis-custody-new/frontend/admin/src/api/auth.ts:0
+[  149330ms] [LOG] 
+[32m欢迎使用 Art Design Pro！
+[0m
+[36m哇！你居然在用我的项目～ 好用的话别忘了去 GitHub 点个 ★Star 呀，你的支持就是我更新的超强动力！祝使用体验满分💯
+[0m
+[33mGitHub: https://github.com/Daymychen/art-design-pro
+[0m
+[31m技术支持（QQ群）: 1038930070，和开发者一起交流～ 群里有小伙伴实时答疑，遇到问题不用慌！
+[0m
+ @ http://127.0.0.1:8767/src/utils/sys/console.ts:10
+[  149360ms] [LOG] 🍍 "worktabStore" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=4282c339:4615
+[  149740ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:8767/@fs/Users/wang/workspace/cregis-custody-manager/docs/cregis-custody-new/frontend/admin/src/api/auth.ts:0
+[  149743ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:8767/@fs/Users/wang/workspace/cregis-custody-manager/docs/cregis-custody-new/frontend/admin/src/api/request.ts:0
+[  149753ms] [WARNING] [Vue Router warn]: uncaught error during route navigation: @ http://127.0.0.1:8767/node_modules/.vite/deps/vue-router.js?v=4282c339:48
+[  149754ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:8767/src/views/auth/login/index.vue?t=1785803919244 @ http://127.0.0.1:8767/node_modules/.vite/deps/vue-router.js?v=4282c339:2617
+[  149754ms] [WARNING] [Vue Router warn]: Unexpected error when starting the router: TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:8767/src/views/auth/login/index.vue?t=1785803919244 @ http://127.0.0.1:8767/node_modules/.vite/deps/vue-router.js?v=4282c339:48
+[  179982ms] [LOG] 
+[32m欢迎使用 Art Design Pro！
+[0m
+[36m哇！你居然在用我的项目～ 好用的话别忘了去 GitHub 点个 ★Star 呀，你的支持就是我更新的超强动力！祝使用体验满分💯
+[0m
+[33mGitHub: https://github.com/Daymychen/art-design-pro
+[0m
+[31m技术支持（QQ群）: 1038930070，和开发者一起交流～ 群里有小伙伴实时答疑，遇到问题不用慌！
+[0m
+ @ http://127.0.0.1:8767/src/utils/sys/console.ts:10
+[  180018ms] [LOG] 🍍 "worktabStore" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=4282c339:4615
+[  180152ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:8767/@fs/Users/wang/workspace/cregis-custody-manager/docs/cregis-custody-new/frontend/admin/src/api/request.ts:0
+[  180154ms] [WARNING] [Vue Router warn]: uncaught error during route navigation: @ http://127.0.0.1:8767/node_modules/.vite/deps/vue-router.js?v=4282c339:48
+[  180155ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:8767/src/views/auth/login/index.vue?t=1785803950928 @ http://127.0.0.1:8767/node_modules/.vite/deps/vue-router.js?v=4282c339:2617
+[  180155ms] [WARNING] [Vue Router warn]: Unexpected error when starting the router: TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:8767/src/views/auth/login/index.vue?t=1785803950928 @ http://127.0.0.1:8767/node_modules/.vite/deps/vue-router.js?v=4282c339:48
+[  180321ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:8767/@fs/Users/wang/workspace/cregis-custody-manager/docs/cregis-custody-new/frontend/admin/src/api/auth.ts:0
+[  251346ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:8767/@vite/client:864
+[  258435ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://127.0.0.1:8767/node_modules/.vite/deps/element-plus_es_components_message_style_css.js?v=c725c5cf:0
+[  258439ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://127.0.0.1:8767/node_modules/.vite/deps/chunk-OWHZE6EB.js?v=c042517c:0
+[  258448ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://127.0.0.1:8767/node_modules/.vite/deps/chunk-SHBEBT6B.js?v=c042517c:0
+[  258451ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://127.0.0.1:8767/node_modules/.vite/deps/chunk-PR4QN5HX.js?v=c042517c:0
+[  258454ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://127.0.0.1:8767/node_modules/.vite/deps/chunk-TRB3VEH7.js?v=c042517c:0
+[  258650ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://127.0.0.1:8767/node_modules/.vite/deps/@vueuse_core.js?v=c725c5cf:0
+[  382626ms] The requested module '/src/api/auth.ts?t=1785804152710' does not provide an export named 'fetchGetUserInfo'
+[  500598ms] [LOG] 
+[32m欢迎使用 Art Design Pro！
+[0m
+[36m哇！你居然在用我的项目～ 好用的话别忘了去 GitHub 点个 ★Star 呀，你的支持就是我更新的超强动力！祝使用体验满分💯
+[0m
+[33mGitHub: https://github.com/Daymychen/art-design-pro
+[0m
+[31m技术支持（QQ群）: 1038930070，和开发者一起交流～ 群里有小伙伴实时答疑，遇到问题不用慌！
+[0m
+ @ http://127.0.0.1:8767/src/utils/sys/console.ts:10
+[  500708ms] [LOG] 🍍 "worktabStore" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=05337e88:4615
+[  503524ms] [LOG] 🍍 "authBootstrap" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=05337e88:4615
+[  503524ms] [LOG] 🍍 "session" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=05337e88:4615
+[  503524ms] [LOG] 🍍 "ui" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=05337e88:4615
+[  505984ms] [LOG] 
+[32m欢迎使用 Art Design Pro！
+[0m
+[36m哇！你居然在用我的项目～ 好用的话别忘了去 GitHub 点个 ★Star 呀，你的支持就是我更新的超强动力！祝使用体验满分💯
+[0m
+[33mGitHub: https://github.com/Daymychen/art-design-pro
+[0m
+[31m技术支持（QQ群）: 1038930070，和开发者一起交流～ 群里有小伙伴实时答疑，遇到问题不用慌！
+[0m
+ @ http://127.0.0.1:8767/src/utils/sys/console.ts:10
+[  506055ms] [LOG] 🍍 "worktabStore" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615
+[  506436ms] [LOG] 🍍 "authBootstrap" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615
+[  506436ms] [LOG] 🍍 "session" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615
+[  506436ms] [LOG] 🍍 "ui" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615

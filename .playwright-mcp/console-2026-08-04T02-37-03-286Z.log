@@ -1,0 +1,30 @@
+[ 1584545ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:8767/@vite/client:864
+[ 1585492ms] [LOG] 
+[32m欢迎使用 Art Design Pro！
+[0m
+[36m哇！你居然在用我的项目～ 好用的话别忘了去 GitHub 点个 ★Star 呀，你的支持就是我更新的超强动力！祝使用体验满分💯
+[0m
+[33mGitHub: https://github.com/Daymychen/art-design-pro
+[0m
+[31m技术支持（QQ群）: 1038930070，和开发者一起交流～ 群里有小伙伴实时答疑，遇到问题不用慌！
+[0m
+ @ http://127.0.0.1:8767/src/utils/sys/console.ts:10
+[ 1585541ms] [LOG] 🍍 "worktabStore" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615
+[ 1585873ms] [LOG] 🍍 "authBootstrap" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615
+[ 1585874ms] [LOG] 🍍 "session" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615
+[ 1585874ms] [LOG] 🍍 "ui" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615
+[ 4399729ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:8767/@vite/client:864
+[ 4400333ms] [LOG] 
+[32m欢迎使用 Art Design Pro！
+[0m
+[36m哇！你居然在用我的项目～ 好用的话别忘了去 GitHub 点个 ★Star 呀，你的支持就是我更新的超强动力！祝使用体验满分💯
+[0m
+[33mGitHub: https://github.com/Daymychen/art-design-pro
+[0m
+[31m技术支持（QQ群）: 1038930070，和开发者一起交流～ 群里有小伙伴实时答疑，遇到问题不用慌！
+[0m
+ @ http://127.0.0.1:8767/src/utils/sys/console.ts:10
+[ 4400359ms] [LOG] 🍍 "worktabStore" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615
+[ 4400442ms] [LOG] 🍍 "authBootstrap" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615
+[ 4400442ms] [LOG] 🍍 "session" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615
+[ 4400442ms] [LOG] 🍍 "ui" store installed 🆕 @ http://127.0.0.1:8767/node_modules/.vite/deps/pinia.js?v=d0a74b21:4615

@@ -1,0 +1,40 @@
+{
+    "name": "cregis-admin-web",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vue-tsc --noEmit && vite build",
+        "build:beta": "VITE_BASE='custody-admin' VITE_ADMIN_API_BASE=/CRM vite build && ssh root@8.210.46.143 'rm -rf /web/custody-web/cregis-custody-admin/*' && scp -r ./dist/* root@8.210.46.143:/web/custody-web/cregis-custody-admin/",
+        "build:test": "VITE_BASE='custody-admin' VITE_ADMIN_API_BASE=/CRM vite build && ssh root@8.217.54.115 'rm -rf /web/vaulink/cregis-custody-admin/*' && scp -r ./dist/* root@8.217.54.115:/web/vaulink/cregis-custody-admin/",
+        "preview": "vite preview",
+        "typecheck": "vue-tsc --noEmit",
+        "test": "vitest run",
+        "test:e2e": "playwright test",
+        "test:e2e:personal-center": "E2E_ADMIN_BACKEND_PORT=20083 E2E_ADMIN_FRONTEND_PORT=8833 E2E_ADMIN_EMAIL=ops.personal-center.qa@cregis.com E2E_ADMIN_USERNAME=ops-personal-center-qa playwright test e2e/personal-center-smoke.spec.ts",
+        "test:e2e:merchant-qa": "playwright test e2e/merchant-list-qa.spec.ts",
+        "test:e2e:merchant-detail-qa": "E2E_ADMIN_BACKEND_PORT=20053 E2E_ADMIN_FRONTEND_PORT=8793 E2E_ADMIN_EMAIL=ops.merchant-detail.qa@cregis.com E2E_ADMIN_USERNAME=ops-merchant-detail-qa playwright test e2e/merchant-detail-qa.spec.ts",
+        "test:e2e:onboarding-qa": "E2E_ADMIN_BACKEND_PORT=20043 E2E_ADMIN_FRONTEND_PORT=8786 E2E_ADMIN_EMAIL=ops.onboarding.qa@cregis.com E2E_ADMIN_USERNAME=ops-onboarding-qa playwright test e2e/onboarding-workbench-qa.spec.ts",
+        "test:e2e:review-detail-qa": "E2E_ADMIN_BACKEND_PORT=20073 E2E_ADMIN_FRONTEND_PORT=8813 E2E_ADMIN_EMAIL=ops.review-detail.qa@cregis.com E2E_ADMIN_USERNAME=ops-review-detail-qa playwright test e2e/kyb-review-detail-qa.spec.ts"
+    },
+    "dependencies": {
+        "echarts": "^5.5.1",
+        "element-plus": "^2.14.1",
+        "pinia": "^3.0.3",
+        "vue": "^3.5.13",
+        "vue-router": "^4.5.1"
+    },
+    "devDependencies": {
+        "@nuintun/qrcode": "^5.0.3",
+        "@playwright/test": "^1.52.0",
+        "@vitejs/plugin-vue": "^5.2.1",
+        "@vue/test-utils": "^2.4.6",
+        "jsdom": "^26.0.0",
+        "pngjs": "^7.0.0",
+        "typescript": "^5.7.3",
+        "vite": "^6.2.1",
+        "vitest": "^3.0.8",
+        "vue-tsc": "^2.2.4"
+    }
+}

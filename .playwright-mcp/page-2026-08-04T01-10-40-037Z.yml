@@ -1,0 +1,3 @@
+- generic [ref=f19e1]:
+  - generic "Toggle devtools panel" [ref=f19e2] [cursor=pointer]
+  - generic "Toggle Component Inspector" [ref=f19e8] [cursor=pointer]

@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.vite/
+v2/node_modules/

@@ -1,0 +1,23 @@
+- generic [ref=e5]:
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - heading "欢迎回来" [level=2] [ref=e8]
+      - heading "Vue3 Admin Better" [level=3] [ref=e9]
+    - generic [ref=e10]:
+      - textbox "请输入用户名" [ref=e19]: admin
+      - textbox "请输入密码" [ref=e29]: "123456"
+      - generic [ref=e35]:
+        - generic [ref=e36] [cursor=pointer]:
+          - generic [ref=e37]:
+            - checkbox "记住我"
+          - generic [ref=e39]: 记住我
+        - link "忘记密码?" [ref=e40] [cursor=pointer]:
+          - /url: javascript:;
+      - button "登录" [ref=e41] [cursor=pointer]
+      - generic [ref=e43]:
+        - text: 还没有账号?
+        - link "立即注册" [ref=e44] [cursor=pointer]:
+          - /url: "#/register"
+  - generic [ref=e46]:
+    - heading "高效 · 便捷 · 安全" [level=2] [ref=e47]
+    - paragraph [ref=e48]: 基于Vue3的现代化管理系统

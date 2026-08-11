@@ -1,0 +1,124 @@
+- generic [ref=e55]:
+  - generic [ref=e58]:
+    - link "Vue3 Admin Better" [ref=e60] [cursor=pointer]:
+      - /url: "#/"
+    - menubar [ref=e65]:
+      - menuitem "首页" [ref=e66] [cursor=pointer]
+      - menuitem "组件" [expanded] [ref=e71]:
+        - menu [ref=e82]:
+          - menuitem "Vue 3 示例" [ref=e83] [cursor=pointer]
+          - menuitem "表格" [ref=e85] [cursor=pointer]
+          - menuitem "树形控件" [ref=e87] [cursor=pointer]
+          - menuitem "图标" [ref=e89] [cursor=pointer]
+          - menuitem "表单" [ref=e91] [cursor=pointer]
+          - menuitem "图表" [ref=e93] [cursor=pointer]
+          - menuitem "权限管理" [active] [ref=e95] [cursor=pointer]
+          - menuitem "嵌套路由" [ref=e97]
+          - menuitem "富文本编辑器" [ref=e103] [cursor=pointer]
+          - menuitem "文件上传" [ref=e105] [cursor=pointer]
+          - menuitem "系统设置" [ref=e107] [cursor=pointer]
+          - menuitem "通知中心" [ref=e109] [cursor=pointer]
+          - menuitem "日历" [ref=e111] [cursor=pointer]
+          - menuitem "任务管理" [ref=e113] [cursor=pointer]
+          - menuitem "数据统计" [ref=e115] [cursor=pointer]
+          - menuitem "帮助中心" [ref=e117] [cursor=pointer]
+          - menuitem "项目管理" [ref=e119] [cursor=pointer]
+          - menuitem "团队管理" [ref=e121] [cursor=pointer]
+          - menuitem "工作流" [ref=e123] [cursor=pointer]
+          - menuitem "知识库" [ref=e125] [cursor=pointer]
+          - menuitem "客户管理" [ref=e127] [cursor=pointer]
+          - menuitem "产品管理" [ref=e129] [cursor=pointer]
+          - menuitem "订单管理" [ref=e131] [cursor=pointer]
+      - menuitem "模板市场" [ref=e133] [cursor=pointer]
+      - menuitem "找工作" [ref=e140] [cursor=pointer]
+      - menuitem "错误页" [ref=e145]
+      - menuitem "支持我们" [ref=e154] [cursor=pointer]
+  - generic [ref=e159]:
+    - generic [ref=e160]:
+      - generic [ref=e162]:
+        - navigation "Breadcrumb" [ref=e167]:
+          - generic [ref=e594]:
+            - link "组件" [ref=e595]
+            - text: ">"
+          - link "权限管理" [ref=e597]
+        - generic [ref=e171]:
+          - generic "进入全屏" [ref=e172]
+          - img "主题配置" [ref=e176] [cursor=pointer]
+          - img "重载所有路由" [ref=e178] [cursor=pointer]
+          - button "用户头像 admin 管理员" [ref=e181] [cursor=pointer]:
+            - img "用户头像" [ref=e183]
+            - generic [ref=e184]:
+              - generic [ref=e185]: admin
+              - generic [ref=e186]: 管理员
+      - generic [ref=e189]:
+        - generic [ref=e190]:
+          - tablist [ref=e194]:
+            - tab "首页" [ref=e195]
+            - tab "权限管理" [selected] [ref=e598]
+          - generic:
+            - tabpanel "权限管理"
+        - button [ref=e201] [cursor=pointer]
+    - generic [ref=e207] [cursor=pointer]:
+      - generic [ref=e208]:
+        - generic [ref=e209]: Ad
+        - link "IT运维节特惠，Max版本买1得4，点我购买" [ref=e211]:
+          - /url: https://api.vuejs-core.cn/pay/alipayPageRedirect?amount=1299
+      - generic [ref=e212]:
+        - generic [ref=e213]: Ad
+        - link "IT运维节特惠，Shop版本新老用户限时折扣，点我购买" [ref=e215]:
+          - /url: https://api.vuejs-core.cn/pay/alipayPageRedirect?amount=1399
+      - generic [ref=e216]:
+        - generic [ref=e217]: Ad
+        - link "IT运维节特惠，Max版本买1得4，点我购买" [ref=e219]:
+          - /url: https://api.vuejs-core.cn/pay/alipayPageRedirect?amount=1299
+      - generic [ref=e220]:
+        - generic [ref=e221]: Ad
+        - link "IT运维节特惠，Shop版本新老用户限时折扣，点我购买" [ref=e223]:
+          - /url: https://api.vuejs-core.cn/pay/alipayPageRedirect?amount=1399
+    - generic [ref=e224]:
+      - link "View source on Github" [ref=e225] [cursor=pointer]:
+        - /url: https://github.com/zxwk1998/vue-admin-better
+      - generic [ref=e609]:
+        - tablist [ref=e613]:
+          - tab "角色权限" [selected] [ref=e615]
+          - tab "用户管理" [ref=e616]
+        - tabpanel "角色权限" [ref=e618]:
+          - generic [ref=e620]:
+            - table [ref=e622]:
+              - rowgroup [ref=e627]:
+                - row [ref=e628]:
+                  - columnheader "角色名称" [ref=e629]
+                  - columnheader "权限" [ref=e631]
+                  - columnheader "操作" [ref=e633]
+            - table [ref=e639]:
+              - rowgroup [ref=e644]:
+                - row [ref=e645]:
+                  - cell "管理员" [ref=e646]
+                  - cell "创建用户 编辑用户 删除用户 分配角色" [ref=e648]:
+                    - generic [ref=e649]:
+                      - generic [ref=e650]: 创建用户
+                      - generic [ref=e652]: 编辑用户
+                      - generic [ref=e654]: 删除用户
+                      - generic [ref=e656]: 分配角色
+                  - cell [ref=e658]:
+                    - generic [ref=e659]:
+                      - button "编辑" [ref=e660] [cursor=pointer]
+                      - button "删除" [ref=e662] [cursor=pointer]
+                - row [ref=e664]:
+                  - cell "编辑者" [ref=e665]
+                  - cell "创建用户 编辑用户" [ref=e667]:
+                    - generic [ref=e668]:
+                      - generic [ref=e669]: 创建用户
+                      - generic [ref=e671]: 编辑用户
+                  - cell [ref=e673]:
+                    - generic [ref=e674]:
+                      - button "编辑" [ref=e675] [cursor=pointer]
+                      - button "删除" [ref=e677] [cursor=pointer]
+                - row [ref=e679]:
+                  - cell "访客" [ref=e680]
+                  - cell [ref=e682]
+                  - cell [ref=e683]:
+                    - generic [ref=e684]:
+                      - button "编辑" [ref=e685] [cursor=pointer]
+                      - button "删除" [ref=e687] [cursor=pointer]
+      - contentinfo [ref=e587]: Copyright vue3-admin-better 开源免费版 2026
